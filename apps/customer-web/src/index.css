@@ -1,0 +1,19 @@
+@import "tailwindcss";
+@source "../../../packages/ui/src";
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+    margin: 0;
+    font-family:
+      "Segoe UI Variable",
+      "Segoe UI",
+      -apple-system,
+      BlinkMacSystemFont,
+      "Inter",
+      system-ui,
+      sans-serif;
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "name": "@smart-xerox/desktop",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Smart Xerox Windows Desktop Application",
+  "main": "./out/main/index.js",
+  "scripts": {
+    "dev": "node ./scripts/run-electron-vite.cjs dev",
+    "build": "electron-vite build",
+    "start": "node ./scripts/run-electron-vite.cjs preview",
+    "typecheck": "tsc -p tsconfig.node.json --noEmit && tsc -p tsconfig.web.json --noEmit",
+    "test": "vitest run",
+    "clean": "node -e \"require('fs').rmSync('out', { recursive: true, force: true })\""
+  },
+  "dependencies": {
+    "@smart-xerox/shared-types": "workspace:*",
+    "@smart-xerox/ui": "workspace:*",
+    "@smart-xerox/validation": "workspace:*",
+    "lucide-react": "^0.511.0",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^4.10.38",
+    "qrcode": "^1.5.4",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "ws": "^8.18.2"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.8",
+    "@types/node": "^24.0.0",
+    "@types/qrcode": "^1.5.5",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "@types/ws": "^8.5.14",
+    "@vitejs/plugin-react": "^4.5.2",
+    "electron": "^36.4.0",
+    "electron-vite": "^3.1.0",
+    "tailwindcss": "^4.1.8",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5",
+    "vitest": "^3.1.4"
+  }
+}
